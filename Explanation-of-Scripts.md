@@ -1,4 +1,4 @@
-Welcome to the Advanced-predictive-Modelling wiki!
+# Binary Logistic Regression
 
 ### Logistic Regression
 The core of the script is the development of a logistic regression model. Logistic regression is used when the dependent variable is binary; in this case, whether an infant's birth weight is classified as low (1) or not low (0). Unlike linear regression, which predicts a continuous outcome, logistic regression predicts the probability of an instance (e.g., an infant) belonging to a particular category (e.g., LBW or not).
